@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:51:26.307Z",
+  "updatedAt": "2026-12-08T22:42:39.090Z",
   "historyDays": 365,
   "commodities": {
     "copper": {
@@ -9,7 +9,7 @@
       "unit": "USD/噸",
       "color": "#CD7F32",
       "icon": "🔶",
-      "price": 12382.25,
+      "price": 12303.98,
       "date": "2026-12-08",
       "history": [
         {
@@ -1018,7 +1018,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 12382.25
+          "price": 12303.98
         }
       ],
       "historyDays": 365,
@@ -1033,7 +1033,7 @@
       "unit": "USD/噸",
       "color": "#A8A9AD",
       "icon": "⬜",
-      "price": 2787,
+      "price": 2797.5,
       "date": "2026-12-08",
       "history": [
         {
@@ -2042,7 +2042,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 2787
+          "price": 2797.5
         }
       ],
       "historyDays": 365,
@@ -3077,7 +3077,7 @@
       "unit": "USD/桶",
       "color": "#2F4F4F",
       "icon": "🛢️",
-      "price": 81.77,
+      "price": 82.28,
       "date": "2026-12-08",
       "history": [
         {
@@ -4086,7 +4086,7 @@
         },
         {
           "date": "2026-12-08",
-          "price": 81.77
+          "price": 82.28
         }
       ],
       "historyDays": 365,
@@ -5107,6 +5107,10 @@
         {
           "date": "2026-12-07",
           "price": 1417
+        },
+        {
+          "date": "2026-12-08",
+          "price": 1460
         }
       ],
       "historyDays": 365,
