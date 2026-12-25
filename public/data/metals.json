@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:40:43.899Z",
+  "updatedAt": "2026-12-25T12:45:23.444Z",
   "historyDays": 365,
   "commodities": {
     "copper": {
@@ -1014,7 +1014,7 @@
         },
         {
           "date": "2026-12-24",
-          "price": 12155.17
+          "price": 12026.2
         }
       ],
       "historyDays": 365,
@@ -2034,7 +2034,7 @@
         },
         {
           "date": "2026-12-24",
-          "price": 2644.5
+          "price": 2735.5
         }
       ],
       "historyDays": 365,
@@ -5094,7 +5094,7 @@
         },
         {
           "date": "2026-12-24",
-          "price": 1466
+          "price": 1421
         }
       ],
       "historyDays": 365,
