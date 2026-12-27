@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:01:15.465Z",
+  "updatedAt": "2026-12-27T03:08:27.691Z",
   "historyDays": 365,
   "commodities": {
     "copper": {
@@ -3069,7 +3069,7 @@
       "unit": "USD/桶",
       "color": "#2F4F4F",
       "icon": "🛢️",
-      "price": 80.93,
+      "price": 80.63,
       "date": "2026-12-24",
       "history": [
         {
